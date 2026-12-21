@@ -20,6 +20,9 @@
 *.docx
 *.rtf
 
+# The only video allowed: NASA demo clip, credited in README.md
+!sample/demo_he.mp4
+
 # Speech models
 vosk-model-*/
 vosk-model-*.zip
