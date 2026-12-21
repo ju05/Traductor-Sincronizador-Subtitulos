@@ -159,3 +159,7 @@ The tests cover timing, overlaps, format, direction marks, the text report and s
 - `voz.py` uses hand-tuned thresholds and loads the whole audio file into memory. Check its output on your own material.
 - `revision_lexica.py` matches text. It can't judge meaning, tone or grammar.
 - Subtitles still need a visual check in a video player.
+
+## License
+
+The code is available under the [MIT License](LICENSE). The NASA video in `sample/` is not covered by it (see [Video credit](#video-credit)).
