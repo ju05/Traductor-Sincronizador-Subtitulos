@@ -1,0 +1,26 @@
+{
+  "_comment": "Illustrative defaults only. Replace them with the rules of your own style guide.",
+  "text": {
+    "ratio_min": 0.5,
+    "ratio_max": 1.0,
+    "max_chars_per_line": 42,
+    "max_ellipsis_per_block": 0.25,
+    "allow_exclamation": true,
+    "direction_marks": "forbid",
+    "review_words": ["בעצם", "כאילו"],
+    "review_words_initial": ["ובכן"],
+    "calques": {
+      "עושה שכל": "calco de 'hacer sentido' — usar הגיוני",
+      "בסוף היום": "posible calco de 'al final del día' — usar בסופו של דבר"
+    }
+  },
+  "srt": {
+    "min_duration_s": 1.0,
+    "max_duration_s": 7.0,
+    "min_gap_s": 0.08,
+    "max_lines": 2,
+    "max_chars_per_line": 42,
+    "max_chars_per_second": 20,
+    "direction_marks": "require"
+  }
+}
